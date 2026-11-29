@@ -58,20 +58,6 @@
   <img src="https://img.shields.io/badge/Unity-000000?style=for-the-badge&logo=unity&logoColor=white" alt="Unity" />
 </p>
 
----
-
-## 📊 Linguaggi più utilizzati su GitHub
-
-<p align="center">
-  <img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=Angelo-exe&layout=normal&langs_count=10&stats_format=percentages&theme=tokyonight"
-    alt="Percentuale dei linguaggi presenti nei repository pubblici GitHub di Angelo-exe"
-  />
-</p>
-
-<sub>Le percentuali sono calcolate automaticamente in base al codice presente nei repository pubblici. Rappresentano la distribuzione del codice su GitHub, non il livello di competenza o il tempo effettivo dedicato a ogni tecnologia.</sub>
-
----
 
 ## 🌱 Attualmente sto studiando
 
