@@ -13,7 +13,7 @@
 
 ## 🧑‍💻 Competenze
 
-### Linguaggi di programmazione
+### 💻 Linguaggi di programmazione
 
 <p>
   <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" alt="C" />
@@ -51,6 +51,26 @@
   <img src="https://img.shields.io/badge/JavaFX-5382A1?style=for-the-badge&logo=openjdk&logoColor=white" alt="JavaFX" />
 </p>
 
+### 🛠️ IDE, strumenti e Game Development
+
+<p>
+  <img src="https://img.shields.io/badge/Android%20Studio-3DDC84?style=for-the-badge&logo=androidstudio&logoColor=white" alt="Android Studio" />
+  <img src="https://img.shields.io/badge/Unity-000000?style=for-the-badge&logo=unity&logoColor=white" alt="Unity" />
+</p>
+
+---
+
+## 📊 Linguaggi più utilizzati su GitHub
+
+<p align="center">
+  <img
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=Angelo-exe&layout=normal&langs_count=10&stats_format=percentages&theme=tokyonight"
+    alt="Percentuale dei linguaggi presenti nei repository pubblici GitHub di Angelo-exe"
+  />
+</p>
+
+<sub>Le percentuali sono calcolate automaticamente in base al codice presente nei repository pubblici. Rappresentano la distribuzione del codice su GitHub, non il livello di competenza o il tempo effettivo dedicato a ogni tecnologia.</sub>
+
 ---
 
 ## 🌱 Attualmente sto studiando
@@ -58,12 +78,12 @@
 - 🤖 **Machine Learning**
 - 📊 **Data Science**
 
-Sono sempre curioso di sperimentare nuove tecnologie, realizzare progetti e ampliare le mie competenze nel mondo dello sviluppo software e dell'intelligenza artificiale.
+Sono sempre curioso di sperimentare nuove tecnologie, realizzare progetti e ampliare le mie competenze nel mondo dello sviluppo software, del mobile development e dell'intelligenza artificiale.
 
 ---
 
 <div align="center">
 
-⭐ **Grazie per la visita!**
+⭐ **Grazie!!!**
 
 </div>
