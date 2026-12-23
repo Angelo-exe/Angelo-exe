@@ -8,7 +8,7 @@
 
 **Computer Science Graduate @ UNISA | MSc Student in Data Science & Machine Learning**
 
-💻 Software Development • 📊 Data Science • 🤖 Artificial Intelligence
+💻 Software Development  📊 Data Science  🤖 Artificial Intelligence
 
 </div>
 
