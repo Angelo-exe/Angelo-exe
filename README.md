@@ -1,24 +1,38 @@
+
+
+```html
 <div align="center">
 
 # 👋 Ang3l0D1B3ll0
+
 ### Angelo-exe
 
-**Hiii! My name is Ang3l0D1B3ll0!** 👋🚀
+**Computer Science Graduate @ UNISA | MSc Student in Data Science & Machine Learning**
 
-*Computer Science graduate from UNISA, Italy | MSc student in Data Science & Machine Learning*
+💻 Software Development • 📊 Data Science • 🤖 Artificial Intelligence
 
 </div>
 
 ---
 
-## 🧑‍💻 Competenze
+## 🧑‍💻 About Me
 
-### 💻 Linguaggi di programmazione
+I'm Angelo, a Computer Science graduate from the **University of Salerno (UNISA), Italy**, currently pursuing a Master's degree in **Data Science & Machine Learning**.
+
+I'm passionate about technology, software development, and problem-solving. I enjoy exploring new tools, experimenting with different technologies, and turning ideas into real-world projects.
+
+My interests range from software and mobile development to data analysis and artificial intelligence.
+
+---
+
+## 🛠️ Technical Skills
+
+### 💻 Programming Languages
 
 <p>
   <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" alt="C" />
   <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
-  <img src="https://img.shields.io/badge/C%23-68217A?style=for-the-badge&logo=csharp&logoColor=white" alt="C sharp" />
+  <img src="https://img.shields.io/badge/C%23-68217A?style=for-the-badge&logo=csharp&logoColor=white" alt="C#" />
   <img src="https://img.shields.io/badge/Visual%20Basic-512BD4?style=for-the-badge&logo=visualbasic&logoColor=white" alt="Visual Basic" />
   <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
@@ -28,48 +42,43 @@
   <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="SQL" />
 </p>
 
-### 🌐 Sviluppo Web
+### 🌐 Web Development
 
 <p>
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS" />
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
   <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white" alt="Bootstrap" />
   <img src="https://img.shields.io/badge/jQuery-0769AD?style=for-the-badge&logo=jquery&logoColor=white" alt="jQuery" />
-  <img src="https://img.shields.io/badge/Ajax-2C3E50?style=for-the-badge&logoColor=white" alt="Ajax" />
+  <img src="https://img.shields.io/badge/AJAX-2C3E50?style=for-the-badge&logoColor=white" alt="AJAX" />
 </p>
 
-### 📱 Sviluppo Mobile
+### 📱 Mobile Development
 
 <p>
   <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter" />
-  <img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" alt="Dart" />
 </p>
 
-### 🖥️ Framework e interfacce
+### 🖥️ Frameworks & UI
 
 <p>
   <img src="https://img.shields.io/badge/JavaFX-5382A1?style=for-the-badge&logo=openjdk&logoColor=white" alt="JavaFX" />
 </p>
 
-### 🛠️ IDE, strumenti e Game Development
+### 🛠️ IDEs, Tools & Game Development
 
 <p>
   <img src="https://img.shields.io/badge/Android%20Studio-3DDC84?style=for-the-badge&logo=androidstudio&logoColor=white" alt="Android Studio" />
   <img src="https://img.shields.io/badge/Unity-000000?style=for-the-badge&logo=unity&logoColor=white" alt="Unity" />
 </p>
 
+---
 
-## 🌱 Attualmente sto studiando
+## 🌱 Currently Learning
 
 - 🤖 **Machine Learning**
 - 📊 **Data Science**
 
-Sono sempre curioso di sperimentare nuove tecnologie, realizzare progetti e ampliare le mie competenze nel mondo dello sviluppo software, del mobile development e dell'intelligenza artificiale.
+I'm always eager to learn, experiment with new technologies, and expand my knowledge in software development, data science, and artificial intelligence.
 
----
+```
 
-<div align="center">
-
-⭐ **Grazie!!!**
-
-</div>
