@@ -1,6 +1,6 @@
 
 
-```html
+html
 <div align="center">
 
 # 👋 Ang3l0D1B3ll0
@@ -80,5 +80,5 @@ My interests range from software and mobile development to data analysis and art
 
 I'm always eager to learn, experiment with new technologies, and expand my knowledge in software development, data science, and artificial intelligence.
 
-```
+
 
